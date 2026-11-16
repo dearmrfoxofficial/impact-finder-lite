@@ -371,6 +371,13 @@
     "cause": "Human Services"
   },
   {
+    "name": "Tri-Border Military Ball Committee",
+    "ein": "425069785",
+    "city": "Apo",
+    "state": "AE",
+    "cause": "Human Services"
+  },
+  {
     "name": "Uss John C Stennis Cvn 74",
     "ein": "871788200",
     "city": "Fpo",
@@ -574,6 +581,13 @@
     "cause": "Human Services"
   },
   {
+    "name": "A Door of Hope Apostolic Church",
+    "ein": "424537174",
+    "city": "Homer",
+    "state": "AK",
+    "cause": "Human Services"
+  },
+  {
     "name": "A Neue Now",
     "ein": "462394768",
     "city": "Anchorage",
@@ -682,20 +696,6 @@
     "name": "ABC Preschool",
     "ein": "920109547",
     "city": "Fairbanks",
-    "state": "AK",
-    "cause": "Human Services"
-  },
-  {
-    "name": "ABC Wrestling",
-    "ein": "921333277",
-    "city": "Anchorage",
-    "state": "AK",
-    "cause": "Human Services"
-  },
-  {
-    "name": "Abrahamic Interfaith Communities",
-    "ein": "854254997",
-    "city": "Anchorage",
     "state": "AK",
     "cause": "Human Services"
   }
