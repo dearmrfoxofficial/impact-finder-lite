@@ -21,6 +21,13 @@
     "cause": "Human Services"
   },
   {
+    "name": "521 Amow Velocity Raptors",
+    "ein": "814317931",
+    "city": "Apo",
+    "state": "AE",
+    "cause": "Human Services"
+  },
+  {
     "name": "603 Aoc Top 3",
     "ein": "472146446",
     "city": "Apo",
@@ -308,6 +315,13 @@
     "cause": "Human Services"
   },
   {
+    "name": "Simien Mountains Mobile Medical Service-Usa",
+    "ein": "475150326",
+    "city": "Apo",
+    "state": "AE",
+    "cause": "Human Services"
+  },
+  {
     "name": "Society of American Military Engineers",
     "ein": "980097848",
     "city": "Apo",
@@ -444,6 +458,13 @@
     "name": "17 Three Ministries",
     "ein": "334720596",
     "city": "Houston",
+    "state": "AK",
+    "cause": "Human Services"
+  },
+  {
+    "name": "22 Ravens",
+    "ein": "432783848",
+    "city": "Wasilla",
     "state": "AK",
     "cause": "Human Services"
   },
@@ -675,27 +696,6 @@
     "name": "Abbott Loop Community Chapel Incorporated",
     "ein": "926003020",
     "city": "Anchorage",
-    "state": "AK",
-    "cause": "Human Services"
-  },
-  {
-    "name": "Abbott Loop Pto",
-    "ein": "475078997",
-    "city": "Anchorage",
-    "state": "AK",
-    "cause": "Human Services"
-  },
-  {
-    "name": "ABC Pregnancy Care Center",
-    "ein": "920113488",
-    "city": "Kenai",
-    "state": "AK",
-    "cause": "Human Services"
-  },
-  {
-    "name": "ABC Preschool",
-    "ein": "920109547",
-    "city": "Fairbanks",
     "state": "AK",
     "cause": "Human Services"
   }
